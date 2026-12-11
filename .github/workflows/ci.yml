@@ -29,10 +29,15 @@ env:
   setup-fedora: &setup-fedora |
     dnf install --assumeyes \
       @development-tools pkgconf meson cmake git python3-pip python3-virtualenv \
-      libgit2-devel libffi-devel nanomsg-devel
+      'pkgconfig(libgit2)' libffi-devel nanomsg-devel
   setup-macos: &setup-macos |
     brew update
     brew install pkgconf meson cmake git libgit2 libffi nanomsg
+  setup-macos-intel: &setup-macos-intel |
+    export HOMEBREW_NO_AUTO_UPDATE=1
+    export HOMEBREW_NO_INSTALL_UPGRADE=1
+    export HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1
+    brew install pkgconf cmake ninja git libgit2 libffi nanomsg
   setup-windows: &setup-windows |
     choco install --yes --no-progress ninja cmake python
     git config --global core.autocrlf false
@@ -55,7 +60,8 @@ jobs:
 
           - name: macOS (x86-64)
             os: macos-26-intel
-            setup: *setup-macos
+            setup: *setup-macos-intel
+            pip-packages: meson
 
           - name: macOS (AArch64)
             os: macos-latest
@@ -129,7 +135,7 @@ jobs:
           fi
 
           . $python_test_venv_activate
-          pip install cram==0.7
+          pip install cram==0.7 ${{ matrix.platform.pip-packages }}
 
           if [ "${{ matrix.platform.os }}" = "windows-latest" ]; then
             pip install meson
