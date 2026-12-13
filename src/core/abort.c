@@ -25,9 +25,11 @@
 #include "abort.h"
 #include "protocol/protocol.h"
 #include "protocol/messages.h"
-#include "criterion/internal/asprintf-compat.h"
+
 #include "criterion/criterion.h"
 #include "criterion/options.h"
+
+#include "criterion/internal/asprintf-compat.h"
 #include "io/event.h"
 #include "io/redirect.h"
 #include "debugbreak.h"

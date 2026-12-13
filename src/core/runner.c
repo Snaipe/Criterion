@@ -27,11 +27,13 @@
 #include <stdio.h>
 #include <errno.h>
 #include NN_H
-#include "criterion/internal/test.h"
+
 #include "criterion/options.h"
+#include "criterion/redirect.h"
+
+#include "criterion/internal/test.h"
 #include "criterion/internal/ordered-set.h"
 #include "criterion/internal/preprocess.h"
-#include "criterion/redirect.h"
 #include "protocol/protocol.h"
 #include "protocol/connect.h"
 #include "protocol/messages.h"

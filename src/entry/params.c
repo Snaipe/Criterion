@@ -24,8 +24,10 @@
 #include <stdio.h>
 #include <locale.h>
 #include <getopt.h>
+
 #include "criterion/criterion.h"
 #include "criterion/options.h"
+
 #include "criterion/internal/ordered-set.h"
 #include "compat/posix.h"
 #include "compat/strtok.h"

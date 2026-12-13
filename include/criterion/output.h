@@ -28,6 +28,8 @@
 #ifndef CRITERION_OUTPUT_H_
 #define CRITERION_OUTPUT_H_
 
+#include <stdio.h>
+
 #include "stats.h"
 
 typedef void criterion_reporter (FILE *stream, struct criterion_global_stats *);

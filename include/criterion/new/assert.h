@@ -456,6 +456,7 @@
 
 #endif /* !CRITERION_DOCGEN */
 
+#include "../assert.h"
 #include "memory.h"
 #include "stream.h"
 

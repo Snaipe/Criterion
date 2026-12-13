@@ -29,6 +29,7 @@
 #define CRITERION_REDIRECT_H_
 
 #include "internal/common.h"
+#include "assert.h"
 
 #ifdef __cplusplus
 # include <cstdio>

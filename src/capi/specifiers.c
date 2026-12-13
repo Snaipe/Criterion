@@ -25,8 +25,9 @@
 #include <string.h>
 #include <wchar.h>
 
-#include "criterion/internal/new_asserts.h"
 #include "criterion/new/memory.h"
+
+#include "criterion/internal/new_asserts.h"
 #include "compat/strtok.h"
 #include "string/xxd.h"
 
