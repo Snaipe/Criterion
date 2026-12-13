@@ -24,8 +24,9 @@
 #include <stdlib.h>
 #include <stdio.h>
 
-#include "criterion/internal/parameterized.h"
 #include "criterion/redirect.h"
+
+#include "criterion/internal/parameterized.h"
 #include "io/redirect.h"
 #include "compat/alloc.h"
 #include "compat/time.h"

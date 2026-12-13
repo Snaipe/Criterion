@@ -23,9 +23,11 @@
  */
 #include <stdio.h>
 #include <stdlib.h>
+
 #include "criterion/types.h"
 #include "criterion/stats.h"
 #include "criterion/options.h"
+
 #include "criterion/internal/ordered-set.h"
 #include "log/logging.h"
 #include "report.h"

@@ -28,6 +28,7 @@
 #ifndef CRITERION_PARAMETERIZED_H_
 #define CRITERION_PARAMETERIZED_H_
 
+#include "criterion.h"
 #include "alloc.h"
 #include "assert.h"
 

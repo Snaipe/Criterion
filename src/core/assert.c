@@ -31,6 +31,7 @@
 
 #include "criterion/criterion.h"
 #include "criterion/abort.h"
+
 #include "criterion/internal/new_asserts.h"
 #include "protocol/protocol.h"
 #include "protocol/messages.h"

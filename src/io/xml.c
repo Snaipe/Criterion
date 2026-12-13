@@ -25,8 +25,10 @@
 #include <stdlib.h>
 #include <string.h>
 #include <locale.h>
+
 #include "criterion/stats.h"
 #include "criterion/options.h"
+
 #include "criterion/internal/ordered-set.h"
 #include "log/logging.h"
 #include "compat/posix.h"

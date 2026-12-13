@@ -26,6 +26,10 @@
 
 #include <stddef.h>
 
+#ifdef __cplusplus
+# include <ostream>
+#endif
+
 #include "../internal/common.h"
 
 #define CR_STREAM_BUFSIZE 4096

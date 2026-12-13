@@ -24,6 +24,12 @@
 #ifndef CRITERION_NEW_MEMORY_H_
 #define CRITERION_NEW_MEMORY_H_
 
+#include <stddef.h>
+
+#ifdef __cplusplus
+# include <ostream>
+#endif
+
 #include "../internal/common.h"
 
 struct cr_mem {

@@ -1,5 +1,7 @@
 #include "i18n.h"
+
 #include "criterion/assert.h"
+
 #include "criterion/internal/asprintf-compat.h"
 
 void init_i18n(void)
